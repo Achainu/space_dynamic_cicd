@@ -1,0 +1,5 @@
+python -m pip install gunicorn
+python -m pip freeze > requirements.txt
+git rm -r --cached .
+git add .
+git status
